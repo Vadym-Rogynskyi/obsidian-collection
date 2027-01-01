@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Obsidian Collection</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: #08090c; color: #e0e4ec;
+    font-family: 'Inter', system-ui, sans-serif;
+    min-height: 100vh; padding: 48px 24px 80px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  .brand {
+    font-size: 12px; letter-spacing: 0.3em; text-transform: uppercase;
+    color: #a09080; margin-bottom: 12px;
+  }
+  h1 {
+    font-size: clamp(32px, 5vw, 46px); font-weight: 300;
+    letter-spacing: -0.03em; line-height: 1.15; margin-bottom: 16px;
+  }
+  .intro {
+    font-size: 15px; color: rgba(224,228,236,0.5);
+    max-width: 480px; line-height: 1.6; margin-bottom: 52px;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+    gap: 18px;
+  }
+  a.card {
+    display: block; text-decoration: none; color: inherit;
+    background: #0a0b0e; border: 1px solid rgba(160,144,128,0.12);
+    border-radius: 12px; padding: 26px 22px;
+    transition: border-color 0.3s, transform 0.3s;
+  }
+  a.card:hover {
+    border-color: rgba(160,144,128,0.4);
+    transform: translateY(-3px);
+  }
+  .num { font-size: 11px; letter-spacing: 0.18em; color: #a09080; margin-bottom: 10px; }
+  .name { font-size: 19px; font-weight: 400; margin-bottom: 8px; }
+  .desc { font-size: 13px; color: rgba(224,228,236,0.42); line-height: 1.5; }
+  footer {
+    margin-top: 72px; font-size: 12px; color: rgba(224,228,236,0.28);
+    letter-spacing: 0.04em;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand">Obsidian Collection</div>
+  <h1>Fifteen studies of<br>volcanic glass</h1>
+  <p class="intro">Pure single-file Three.js experiences exploring fracture, polish, density and the architecture of black glass. Click to enter.</p>
+  <div class="grid">
+    <a class="card" href="glass.html"><div class="num">01</div><div class="name">Glass</div><div class="desc">Volcanic transparency</div></a>
+    <a class="card" href="fracture.html"><div class="num">02</div><div class="name">Fracture</div><div class="desc">Sharp break</div></a>
+    <a class="card" href="polish.html"><div class="num">03</div><div class="name">Polish</div><div class="desc">Refined surface</div></a>
+    <a class="card" href="density.html"><div class="num">04</div><div class="name">Density</div><div class="desc">Concentrated mass</div></a>
+    <a class="card" href="shard.html"><div class="num">05</div><div class="name">Shard</div><div class="desc">Broken fragment</div></a>
+    <a class="card" href="black.html"><div class="num">06</div><div class="name">Black</div><div class="desc">Absolute darkness</div></a>
+    <a class="card" href="edge.html"><div class="num">07</div><div class="name">Edge</div><div class="desc">Cutting line</div></a>
+    <a class="card" href="mirror.html"><div class="num">08</div><div class="name">Mirror</div><div class="desc">Reflective face</div></a>
+    <a class="card" href="core.html"><div class="num">09</div><div class="name">Core</div><div class="desc">Solid center</div></a>
+    <a class="card" href="vein.html"><div class="num">10</div><div class="name">Vein</div><div class="desc">Internal structure</div></a>
+    <a class="card" href="cut.html"><div class="num">11</div><div class="name">Cut</div><div class="desc">Clean division</div></a>
+    <a class="card" href="depth.html"><div class="num">12</div><div class="name">Depth</div><div class="desc">Measured darkness</div></a>
+    <a class="card" href="luster.html"><div class="num">13</div><div class="name">Luster</div><div class="desc">Soft sheen</div></a>
+    <a class="card" href="mass.html"><div class="num">14</div><div class="name">Mass</div><div class="desc">Heavy form</div></a>
+    <a class="card" href="stone.html"><div class="num">15</div><div class="name">Stone</div><div class="desc">Geological presence</div></a>
+  </div>
+  <footer>Vadym Rogynskyi · 2027 · Companion to Obsidian</footer>
+</div>
+</body>
+</html>
